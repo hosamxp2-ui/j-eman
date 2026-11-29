@@ -1,1 +1,0 @@
-<resources><style name="Theme.JEman" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:colorAccent">#A87924</item><item name="android:navigationBarColor">#FAF8F3</item><item name="android:windowLightStatusBar">true</item><item name="android:statusBarColor">#FAF8F3</item></style></resources>
